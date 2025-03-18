@@ -36,14 +36,10 @@ ClipNest is powered by cutting-edge AI technology, ensuring a smooth and intelli
 
 ---
 
-## 📜 **License**
-This project is open-source and available under the [MIT License](LICENSE).
-
----
 
 ## 💬 **Feedback**
-We’d love to hear your thoughts! If you have any feedback or suggestions, feel free to open an issue or reach out to us.
-
+I’d love to hear your thoughts! If you have any feedback or suggestions, feel free to open an issue or reach out to me.
+[Email me](armanomidian@aol.com)
 ---
 
 ## 🌟 **Star This Project**
