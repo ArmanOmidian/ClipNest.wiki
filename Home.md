@@ -39,7 +39,8 @@ ClipNest is powered by cutting-edge AI technology, ensuring a smooth and intelli
 
 ## 💬 **Feedback**
 I’d love to hear your thoughts! If you have any feedback or suggestions, feel free to open an issue or reach out to me.
-[Email me](armanomidian@aol.com)
+[Email me](mailto:armanomidian@aol.com)
+
 ---
 
 ## 🌟 **Star This Project**
